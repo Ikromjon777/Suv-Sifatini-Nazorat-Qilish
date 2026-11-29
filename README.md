@@ -29,5 +29,22 @@ Suvning elektr o'tkazuvchanligi (EC — Electrical Conductivity) — suvning ele
 
 TDS (Total Dissolved Solids) suvda erigan umumiy moddalar miqdorini bildiradi. TDS va EC o'zaro bog'liq ko'rsatkichlar bo'lib, TDS qiymatidan foydalanib EC ni taxminiy hisoblash mumkin.
 ![Suv tarkibidagi ionlar va elektr o'tkazuvchanlik](images/photo2.jpg)
-**2-rasm. Suv tarkibidagi ionlar miqdori va elektr o'tkazuvchanlik o'rtasidagi bog'liqlik.**
+## Analog TDS sensori
+
+Analog TDS sensori suv tarkibidagi umumiy erigan moddalar miqdorini (TDS) o'lchash uchun mo'ljallangan. U suv sifatini tekshirish, ichimlik suvi monitoringi va boshqa suv tahlili jarayonlarida qo'llaniladi. Sensor 3.3–5.5 V kuchlanish oralig'ida ishlashga mo'ljallangan bo'lib, analog chiqish signali orqali mikrokontroller bilan ma'lumot almashadi.
+![Analog TDS sensori](images/photo3.jpg)
+Sensor zondi suvga tushiriladi va suv tarkibidagi erigan moddalar bilan bog'liq elektr xususiyatlarini aniqlaydi. Elektron modul zond orqali olingan signalni analog kuchlanish ko'rinishida chiqaradi. ESP32 mikrokontrolleri ushbu signalni qabul qilib, qayta ishlaydi va TDS qiymatini ppm (parts per million) birlikda hisoblaydi.
+
+TDS sensorining zondi suv bilan bevosita kontaktda ishlaydi. O'lchash vaqtida elektron modul suvdan tashqarida saqlanishi kerak.
+![TDS sensorining elektron moduli](images/photo4.jpg)
+Sensor orqali olingan analog signal ESP32 ning analog kirishi orqali qabul qilinadi. Mikrokontroller ushbu signalni qayta ishlash orqali suvning TDS qiymatini aniqlaydi. O'lchov natijasi OLED displeyda ppm birlikda namoyish etiladi.
+
+### Specifications
+
+- Input Voltage: 3.3–5.5 V (sensor modulining ishlab chiqaruvchi ko'rsatmasiga muvofiq)
+- Analog Output: Analog signal
+- TDS Measurement Unit: ppm
+- Microcontroller: ESP32
+- Measurement Method: Analog signal asosida o'lchash
+- Probe: Suvga tushiriladigan zond
 
