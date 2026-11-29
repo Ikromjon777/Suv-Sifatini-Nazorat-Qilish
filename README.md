@@ -30,4 +30,4 @@ Suvning elektr o'tkazuvchanligi (EC — Electrical Conductivity) — suvning ele
 TDS (Total Dissolved Solids) suvda erigan umumiy moddalar miqdorini bildiradi. TDS va EC o'zaro bog'liq ko'rsatkichlar bo'lib, TDS qiymatidan foydalanib EC ni taxminiy hisoblash mumkin.
 ![Suv tarkibidagi ionlar va elektr o'tkazuvchanlik](images/photo2.jpg)
 **2-rasm. Suv tarkibidagi ionlar miqdori va elektr o'tkazuvchanlik o'rtasidagi bog'liqlik.**
-**2-rasm.** Suv tarkibidagi erigan ionlar miqdori va elektr o'tkazuvchanlik o'rtasidagi bog'liqlik.
+
