@@ -25,10 +25,9 @@ IoT asosida ESP32 yordamida suv sifatini monitoring qilish tizimini yaratish uch
 | 8 | Breadboard | 1 |
 ## Suvning elektr o'tkazuvchanligi (EC) nima?
 
-Suvning elektr o'tkazuvchanligi (EC — Electrical Conductivity) — suvning elektr tokini o'tkazish qobiliyatini ifodalovchi ko'rsatkich. Suvda erigan tuzlar va boshqa moddalar ionlarga ajraladi. Ushbu ionlar elektr tokini o'tkazadi, shu sababli suvning elektr o'tkazuvchanligi undagi ionlar miqdoriga bog'liq.
-
-Suv tarkibida erigan ionlar miqdori ortishi bilan, odatda, elektr o'tkazuvchanlik ham ortadi. Distillangan suvda ionlar miqdori kam bo'lgani uchun elektr o'tkazuvchanlik past, tuzli suvda esa yuqori bo'ladi.
+Suvning elektr o'tkazuvchanligi (EC — Electrical Conductivity) — suvning elektr tokini o'tkazish qobiliyatini ifodalovchi ko'rsatkich. Suvda erigan tuzlar va boshqa moddalar ionlarga ajraladi. Ushbu ionlar elektr tokini o'tkazadi, shu sababli suvning elektr o'tkazuvchanligi undagi ionlar miqdoriga bog'liq. Suv tarkibida erigan ionlar miqdori ortishi bilan, odatda, elektr o'tkazuvchanlik ham ortadi. Distillangan suvda ionlar miqdori kam bo'lgani uchun elektr o'tkazuvchanlik past, tuzli suvda esa yuqori bo'ladi.
 
 TDS (Total Dissolved Solids) suvda erigan umumiy moddalar miqdorini bildiradi. TDS va EC o'zaro bog'liq ko'rsatkichlar bo'lib, TDS qiymatidan foydalanib EC ni taxminiy hisoblash mumkin.
-
+![Suv tarkibidagi ionlar va elektr o'tkazuvchanlik](images/photo2.jpg)
+**2-rasm. Suv tarkibidagi ionlar miqdori va elektr o'tkazuvchanlik o'rtasidagi bog'liqlik.**
 **2-rasm.** Suv tarkibidagi erigan ionlar miqdori va elektr o'tkazuvchanlik o'rtasidagi bog'liqlik.
