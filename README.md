@@ -52,7 +52,7 @@ Sensorning TDS o'lchash diapazoni 0 ~ 1000 ppm bo'lib, o'lchash aniqligi 25 °C 
 - TDS o'lchash aniqligi: ±10% F.S. (25 °C)
 - Suv o'tkazmaydigan sensor zondi
 
-### DS18B20 suv o'tkazmaydigan harorat sensori
+## DS18B20 suv o'tkazmaydigan harorat sensori
 DS18B20 sensori haroratni o'lchash uchun mo'ljallangan, suv o'tkazmaydigan va oldindan simlar bilan ulangan sensor versiyasidir. U uzoqroq masofadagi yoki nam muhitdagi haroratni o'lchashda foydalaniladi. Sensor haroratni −55°C dan +125°C gacha o'lchashi mumkin. Sensor kabeli PVC qoplama bilan himoyalangan.
 
 DS18B20 — 1-Wire raqamli harorat sensori bo'lib, o'lchash diapazonining katta qismida ±0.5°C aniqlikni ta'minlaydi. U mikrokontrollerlar bilan bitta raqamli pin orqali ishlash imkoniyatiga ega.
