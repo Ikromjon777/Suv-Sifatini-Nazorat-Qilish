@@ -31,20 +31,19 @@ TDS (Total Dissolved Solids) suvda erigan umumiy moddalar miqdorini bildiradi. T
 ![Suv tarkibidagi ionlar va elektr o'tkazuvchanlik](images/photo2.jpg)
 ## Analog TDS sensori
 
-Analog TDS sensori suv tarkibidagi umumiy erigan moddalar miqdorini (TDS) o'lchash uchun mo'ljallangan. U suv sifatini tekshirish, ichimlik suvi monitoringi va boshqa suv tahlili jarayonlarida qo'llaniladi. Sensor 3.3–5.5 V kuchlanish oralig'ida ishlashga mo'ljallangan bo'lib, analog chiqish signali orqali mikrokontroller bilan ma'lumot almashadi.
+Analog TDS sensori suv tarkibidagi umumiy erigan moddalar miqdorini (TDS) o'lchash uchun mo'ljallangan. Ushbu sensor ichimlik suvi, gidroponika va boshqa suv sifatini tekshirish sohalarida qo'llanilishi mumkin. Sensor 3.3 ~ 5.5V kuchlanish kirishini qo'llab-quvvatlaydi va 0 ~ 2.3V analog chiqish kuchlanishiga ega bo'lib, uni 5V yoki 3.3V boshqaruv tizimlari va mikrokontrollerlar bilan ishlatish imkonini beradi.
 ![Analog TDS sensori](images/photo3.jpg)
-Sensor zondi suvga tushiriladi va suv tarkibidagi erigan moddalar bilan bog'liq elektr xususiyatlarini aniqlaydi. Elektron modul zond orqali olingan signalni analog kuchlanish ko'rinishida chiqaradi. ESP32 mikrokontrolleri ushbu signalni qabul qilib, qayta ishlaydi va TDS qiymatini ppm (parts per million) birlikda hisoblaydi.
-
-TDS sensorining zondi suv bilan bevosita kontaktda ishlaydi. O'lchash vaqtida elektron modul suvdan tashqarida saqlanishi kerak.
+Sensorning signal hosil qilish manbai AC signal bo'lib, u zondning polarizatsiyasini samarali ravishda oldini olish va zondning ishlash muddatini uzaytirishga yordam beradi. Shu bilan birga, chiqish signalining barqarorligini oshiradi. TDS sensorining zondi suv o'tkazmaydigan bo'lib, uzoq muddatli o'lchash uchun suvga tushirilishi mumkin.
 ![TDS sensorining elektron moduli](images/photo4.jpg)
-Sensor orqali olingan analog signal ESP32 ning analog kirishi orqali qabul qilinadi. Mikrokontroller ushbu signalni qayta ishlash orqali suvning TDS qiymatini aniqlaydi. O'lchov natijasi OLED displeyda ppm birlikda namoyish etiladi.
+Sensorning TDS o'lchash diapazoni 0 ~ 1000 ppm bo'lib, o'lchash aniqligi 25 °C haroratda ±10% F.S. ni tashkil etadi. Sensor zondidan 55 °C dan yuqori haroratdagi suvda foydalanish tavsiya etilmaydi.
 
 ### Specifications
 
-- Input Voltage: 3.3–5.5 V (sensor modulining ishlab chiqaruvchi ko'rsatmasiga muvofiq)
-- Analog Output: Analog signal
-- TDS Measurement Unit: ppm
-- Microcontroller: ESP32
-- Measurement Method: Analog signal asosida o'lchash
-- Probe: Suvga tushiriladigan zond
+- Input Voltage: 3.3 ~ 5.5V
+- Output Voltage: 0 ~ 2.3V
+- Working Current: 3 ~ 6mA
+- TDS Measurement Range: 0 ~ 1000ppm
+- TDS Measurement Accuracy: ±10% F.S. (25 °C)
+- Waterproof Probe
+
 
