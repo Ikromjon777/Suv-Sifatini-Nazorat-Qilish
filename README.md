@@ -1,57 +1,11 @@
+# IoT asosida ESP32 yordamida ichimlik suvi sifatini monitoring qilish tizimi
 
-# ESP32 Asosida Suv Sifatini Monitoring Qilish Tizimi
+## Loyiha haqida umumiy ma'lumot
 
-## Loyiha haqida
+  Ushbu loyihada ESP32 Wi-Fi mikrokontrolleri, TDS sensori, DS18B20 harorat sensori va Turbidity (loyqalik) sensori yordamida suv sifatini monitoring qilish tizimi ishlab chiqiladi. Mazkur tizim suv sifatini baholashda muhim bo'lgan fizik-kimyoviy ko'rsatkichlarni kuzatish, o'lchash va tahlil qilish uchun mo'ljallangan.
 
-Ushbu loyiha ESP32 mikrokontrolleri asosida suv sifatini monitoring qilish tizimini ishlab chiqishga qaratilgan. Tizim suvning muhim fizik-kimyoviy ko'rsatkichlarini uchta sensor yordamida o'lchash va monitoring qilish imkonini beradi.
+  Tizim suvdagi erigan moddalar miqdorini (TDS), suv haroratini hamda uning loyqalik darajasini aniqlash imkonini beradi. Sensorlardan olingan ma'lumotlar ESP32 mikrokontrolleri tomonidan qabul qilinadi va qayta ishlanadi. O'lchash natijalari OLED displeyda namoyish etiladi.
 
-Qurilmada TDS sensori, DS18B20 harorat sensori va turbidity (loyqalik) sensori qo'llaniladi. Sensorlardan olingan ma'lumotlar ESP32 mikrokontrolleri tomonidan qayta ishlanadi va OLED displeyda namoyish etiladi.
+  Ushbu qurilma suv sifatining asosiy parametrlarini kuzatish orqali monitoring jarayonini avtomatlashtirishga yordam beradi. TDS, harorat va loyqalik ko'rsatkichlarini birgalikda kuzatish suvning fizik-kimyoviy holati haqida dastlabki ma'lumot olish imkonini beradi.
 
-## Loyihaning maqsadi
-
-Suv sifatining asosiy ko'rsatkichlarini real vaqt rejimida o'lchash, sensorlardan olingan ma'lumotlarni qayta ishlash va foydalanuvchiga qulay shaklda taqdim etuvchi elektron monitoring tizimini yaratish.
-
-## Loyihaning vazifalari
-
-- ESP32 mikrokontrolleri asosida monitoring qurilmasini yaratish.
-- Suvdagi erigan moddalar miqdorini TDS sensori orqali o'lchash.
-- Suv haroratini DS18B20 sensori yordamida aniqlash.
-- Suv loyqaligini turbidity sensori orqali o'rganish.
-- Sensorlardan olingan ma'lumotlarni qayta ishlash.
-- O'lchov natijalarini OLED displeyda ko'rsatish.
-- Qurilmaning ishlashini tajribalar orqali tekshirish va natijalarni tahlil qilish.
-
-## Qurilmaning asosiy komponentlari
-
-| Komponent | Vazifasi |
-|---|---|
-| ESP32 | Sensor ma'lumotlarini qabul qilish va qayta ishlash |
-| TDS sensor | Suvdagi erigan moddalar miqdorini aniqlash |
-| DS18B20 | Suv haroratini o'lchash |
-| Turbidity sensor | Suv loyqaligini aniqlash |
-| OLED SSD1306 | O'lchov natijalarini ko'rsatish |
-
-## Monitoring qilinadigan parametrlar
-
-- **TDS:** Total Dissolved Solids, ppm.
-- **Temperature:** Suv harorati, °C.
-- **Turbidity:** Suv loyqaligi, sensor signali va kalibrlash asosida NTU.
-
-## Loyihaning ishlash prinsipi
-
-Sensorlar suvning tegishli ko'rsatkichlarini o'lchaydi va elektr signallari orqali ESP32 mikrokontrolleriga uzatadi. ESP32 ushbu signallarni qayta ishlaydi, tegishli hisoblashlarni amalga oshiradi va olingan natijalarni OLED displeyda namoyish etadi.
-
-## Loyiha holati
-
-- [x] ESP32 mikrokontrollerini tanlash
-- [x] TDS sensorini ulash
-- [x] DS18B20 harorat sensorini ulash
-- [x] OLED displeyni ulash
-- [ ] Turbidity sensorini ulash va tekshirish
-- [ ] Sensorlarni kalibrlash
-- [ ] Tajriba natijalarini to'plash
-- [ ] Natijalarni tahlil qilish
-
-## Xulosa
-
-Mazkur loyiha suv sifatini kuzatish uchun ESP32 mikrokontrolleri va uchta sensor asosida elektron monitoring tizimini yaratishga qaratilgan. Tizimning funksional imkoniyatlari sensorlar orqali ma'lumotlarni olish, qayta ishlash va displeyda ko'rsatishga asoslangan.
+  Loyihada TDS sensori orqali suvdagi umumiy erigan moddalar miqdori aniqlanadi, DS18B20 suv haroratini o'lchaydi va Turbidity sensori suvning loyqalik holatini aniqlash uchun ishlatiladi. Olingan ma'lumotlar qurilmaning OLED displeyida foydalanuvchiga qulay tarzda ko'rsatiladi.
