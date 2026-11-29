@@ -31,8 +31,8 @@ TDS (Total Dissolved Solids) suvda erigan umumiy moddalar miqdorini bildiradi. T
 <p align="center">
   <img src="images/photo2.jpg" width="400">
 </p>
-## Analog TDS sensori
 
+## Analog TDS sensori
 Analog TDS sensori suv tarkibidagi umumiy erigan moddalar miqdorini (TDS) o'lchash uchun mo'ljallangan. Ushbu sensor ichimlik suvi, gidroponika va boshqa suv sifatini tekshirish sohalarida qo'llanilishi mumkin. Sensor 3.3 ~ 5.5V kuchlanish kirishini qo'llab-quvvatlaydi va 0 ~ 2.3V analog chiqish kuchlanishiga ega bo'lib, uni 5V yoki 3.3V boshqaruv tizimlari va mikrokontrollerlar bilan ishlatish imkonini beradi.
 <p align="center">
   <img src="images/photo3.jpg" width="400">
@@ -43,13 +43,12 @@ Sensorning signal hosil qilish manbai AC signal bo'lib, u zondning polarizatsiya
 </p>
 Sensorning TDS o'lchash diapazoni 0 ~ 1000 ppm bo'lib, o'lchash aniqligi 25 °C haroratda ±10% F.S. ni tashkil etadi. Sensor zondidan 55 °C dan yuqori haroratdagi suvda foydalanish tavsiya etilmaydi.
 
-### Specifications
+### Texnik xususiyatlari 
 
-- Input Voltage: 3.3 ~ 5.5V
-- Output Voltage: 0 ~ 2.3V
-- Working Current: 3 ~ 6mA
-- TDS Measurement Range: 0 ~ 1000ppm
-- TDS Measurement Accuracy: ±10% F.S. (25 °C)
-- Waterproof Probe
-
+- Kirish kuchlanishi: 3.3 ~ 5.5V
+- Chiqish kuchlanishi: 0 ~ 2.3V
+- Ishlash toki: 3 ~ 6mA
+- TDS o'lchash diapazoni: 0 ~ 1000ppm
+- TDS o'lchash aniqligi: ±10% F.S. (25 °C)
+- Suv o'tkazmaydigan sensor zondi
 
