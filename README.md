@@ -74,3 +74,32 @@ Sensor analog (AO) va raqamli (DO) signal chiqishlariga ega. Loyihamizda suv loy
 
 
 Sensor 5°C dan 90°C gacha bo'lgan harorat oralig'ida ishlashga mo'ljallangan. Analog signal ESP32 tomonidan raqamli qiymatga aylantiriladi va dasturiy qayta ishlash orqali suv loyqaliligining o'zgarishi aniqlanadi. Loyqalilik NTU (Nephelometric Turbidity Units) birligida ifodalanishi mumkin. Sensor kuchlanishi va NTU qiymati o'rtasidagi aniq bog'liqlikni aniqlash uchun kalibrlash talab etiladi.
+
+## Qurilmani ulash sxemasi: ESP32 asosida IoT suv sifatini monitoring qilish tizimi
+Endi TDS sensori, DS18B20 harorat sensori va Turbidity (loyqalilik) sensorini ESP32 mikrokontrolleriga ulash jarayonini ko'rib chiqamiz. Loyihamizda ushbu uchta sensor suvning fizik-kimyoviy ko'rsatkichlarini kuzatish uchun ishlatiladi.
+
+Harorat sensoridan foydalanishimizning asosiy sababi shundaki, suv harorati TDS orqali hisoblanadigan elektr o'tkazuvchanlik (EC) ko'rsatkichiga ta'sir qiladi. Haroratning oshishi yoki pasayishi suvning elektr o'tkazuvchanligi qiymatini o'zgartiradi. Shu sababli, DS18B20 sensori yordamida suv harorati o'lchanadi va TDS/EC ko'rsatkichlarini harorat ta'sirini hisobga olgan holda tahlil qilish imkoniyati yaratiladi.
+
+Bundan tashqari, Turbidity sensori suvning loyqalilik darajasidagi o'zgarishlarni aniqlaydi. Uchta sensor orqali olingan ma'lumotlar ESP32 tomonidan qayta ishlanadi va monitoring tizimida foydalaniladi.
+
+Quyida loyihamiz uchun sensorlarni ESP32 mikrokontrolleriga ulash sxemasi keltirilgan.
+<p align="center">
+  <img src="images/photo8.jpg" width="400">
+</p>
+
+TDS sensori, DS18B20 harorat sensori va Turbidity (loyqalilik) sensorini ESP32 mikrokontrolleriga ulash uchun sensorlarning quvvat, signal va yer (GND) liniyalari tegishli pinlarga ulanadi. TDS va Turbidity sensorlarining VCC hamda GND pinlari quvvat manbai va GND liniyalariga, analog signal chiqishlari (AO) esa ESP32 ning analog kirish pinlariga ulanadi. Loyihamizda TDS sensorining analog chiqishi GPIO34 (ADC) piniga, Turbidity sensorining analog chiqishi esa GPIO35 (ADC) piniga ulanadi.
+
+DS18B20 harorat sensorining DATA chiqishi ESP32 ning GPIO4 piniga ulanadi. Sensorning DATA va 3.3V liniyalari orasiga 4.7 kΩ pull-up rezistor ulash signal uzatishning barqarorligini ta'minlash uchun tavsiya etiladi.
+
+### Bizning qurilmamizdagi pinlar
+
+| Sensor | ESP32 piniga ulanish |
+|---|---|
+| TDS Sensor AO | GPIO34 |
+| DS18B20 DATA | GPIO4 |
+| Turbidity AO | GPIO35 |
+| Sensor VCC | Quvvat liniyasi |
+| Sensor GND | GND |
+<p align="center">
+  <img src="images/photo9.jpg" width="400">
+</p>
