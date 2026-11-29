@@ -28,14 +28,19 @@ IoT asosida ESP32 yordamida suv sifatini monitoring qilish tizimini yaratish uch
 Suvning elektr o'tkazuvchanligi (EC — Electrical Conductivity) — suvning elektr tokini o'tkazish qobiliyatini ifodalovchi ko'rsatkich. Suvda erigan tuzlar va boshqa moddalar ionlarga ajraladi. Ushbu ionlar elektr tokini o'tkazadi, shu sababli suvning elektr o'tkazuvchanligi undagi ionlar miqdoriga bog'liq. Suv tarkibida erigan ionlar miqdori ortishi bilan, odatda, elektr o'tkazuvchanlik ham ortadi. Distillangan suvda ionlar miqdori kam bo'lgani uchun elektr o'tkazuvchanlik past, tuzli suvda esa yuqori bo'ladi.
 
 TDS (Total Dissolved Solids) suvda erigan umumiy moddalar miqdorini bildiradi. TDS va EC o'zaro bog'liq ko'rsatkichlar bo'lib, TDS qiymatidan foydalanib EC ni taxminiy hisoblash mumkin.
-![Suv tarkibidagi ionlar va elektr o'tkazuvchanlik](images/photo2.jpg)
-<img src="images/photo2.jpg" width="400">
+<p align="center">
+  <img src="images/photo2.jpg" width="400">
+</p>
 ## Analog TDS sensori
 
 Analog TDS sensori suv tarkibidagi umumiy erigan moddalar miqdorini (TDS) o'lchash uchun mo'ljallangan. Ushbu sensor ichimlik suvi, gidroponika va boshqa suv sifatini tekshirish sohalarida qo'llanilishi mumkin. Sensor 3.3 ~ 5.5V kuchlanish kirishini qo'llab-quvvatlaydi va 0 ~ 2.3V analog chiqish kuchlanishiga ega bo'lib, uni 5V yoki 3.3V boshqaruv tizimlari va mikrokontrollerlar bilan ishlatish imkonini beradi.
-![Analog TDS sensori](images/photo3.jpg)
+<p align="center">
+  <img src="images/photo3.jpg" width="400">
+</p>
 Sensorning signal hosil qilish manbai AC signal bo'lib, u zondning polarizatsiyasini samarali ravishda oldini olish va zondning ishlash muddatini uzaytirishga yordam beradi. Shu bilan birga, chiqish signalining barqarorligini oshiradi. TDS sensorining zondi suv o'tkazmaydigan bo'lib, uzoq muddatli o'lchash uchun suvga tushirilishi mumkin.
-![TDS sensorining elektron moduli](images/photo4.jpg)
+<p align="center">
+  <img src="images/photo4.jpg" width="400">
+</p>
 Sensorning TDS o'lchash diapazoni 0 ~ 1000 ppm bo'lib, o'lchash aniqligi 25 °C haroratda ±10% F.S. ni tashkil etadi. Sensor zondidan 55 °C dan yuqori haroratdagi suvda foydalanish tavsiya etilmaydi.
 
 ### Specifications
