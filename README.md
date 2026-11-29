@@ -71,4 +71,5 @@ Sensor 5 V kuchlanish bilan ishlaydi va maksimal 40 mA tok iste'mol qiladi. Unin
   <img src="images/photo7.jpg" width="400">
 </p>
 Sensor analog (AO) va raqamli (DO) signal chiqishlariga ega. Loyihamizda suv loyqaliligini kuzatish uchun analog AO chiqishidan foydalaniladi. Sensorning analog signalidan olingan kuchlanish ESP32 mikrokontrollerining analog kirishiga uzatiladi. Sensor chiqish kuchlanishi 4.5 V gacha yetishi mumkinligi sababli, ESP32 analog kirishiga uzatiladigan kuchlanishni mikrokontrollerning ruxsat etilgan darajasiga moslashtirish uchun kuchlanishni pasaytiruvchi rezistorlar zanjiridan foydalaniladi.
+
 Sensor 5°C dan 90°C gacha bo'lgan harorat oralig'ida ishlashga mo'ljallangan. Analog signal ESP32 tomonidan raqamli qiymatga aylantiriladi va dasturiy qayta ishlash orqali suv loyqaliligining o'zgarishi aniqlanadi. Loyqalilik NTU (Nephelometric Turbidity Units) birligida ifodalanishi mumkin. Sensor kuchlanishi va NTU qiymati o'rtasidagi aniq bog'liqlikni aniqlash uchun kalibrlash talab etiladi.
