@@ -60,3 +60,15 @@ DS18B20 — 1-Wire raqamli harorat sensori bo'lib, o'lchash diapazonining katta 
   <img src="images/photo5.jpg" width="400">
 </p>
 DS18B20 sensoridan foydalanish uchun Dallas Temperature Sensor Library va One-Wire Library kutubxonalari talab qilinadi. Sensorning DATA liniyasini barqaror ishlatish uchun 4.7 kΩ rezistor DATA va VCC liniyalari orasida pull-up rezistor sifatida ulanadi.
+
+## Turbidity (loyqalilik) sensori
+Turbidity sensori suv tarkibidagi muallaq zarrachalar miqdoriga bog'liq loyqalilikni optik usulda aniqlash uchun mo'ljallangan. Sensor yorug'likning suv orqali o'tishi va tarqalishidagi o'zgarishlarni aniqlash prinsipi asosida ishlaydi. Suv tarkibidagi zarrachalar yorug'likning o'tishiga ta'sir qiladi, natijada sensorning analog chiqishida kuchlanish o'zgarishi yuzaga keladi. Ushbu o'zgarishlar suvning loyqalilik darajasini baholashda foydalaniladi.
+<p align="center">
+  <img src="images/photo6.jpg" width="400">
+</p>
+Sensor 5 V kuchlanish bilan ishlaydi va maksimal 40 mA tok iste'mol qiladi. Uning analog chiqish kuchlanishi 0–4.5 V diapazonida o'zgarishi mumkin. Sensor yorug'likning suv tarkibidagi zarrachalar tomonidan tarqalishi va yutilishi bilan bog'liq o'zgarishlarni elektr signaliga aylantiradi. Sensorning javob berish vaqti 500 ms dan kam bo'lib, o'lchash jarayonida suv loyqaliligining o'zgarishini kuzatish imkonini beradi.
+<p align="center">
+  <img src="images/photo7.jpg" width="400">
+</p>
+Sensor analog (AO) va raqamli (DO) signal chiqishlariga ega. Loyihamizda suv loyqaliligini kuzatish uchun analog AO chiqishidan foydalaniladi. Sensorning analog signalidan olingan kuchlanish ESP32 mikrokontrollerining analog kirishiga uzatiladi. Sensor chiqish kuchlanishi 4.5 V gacha yetishi mumkinligi sababli, ESP32 analog kirishiga uzatiladigan kuchlanishni mikrokontrollerning ruxsat etilgan darajasiga moslashtirish uchun kuchlanishni pasaytiruvchi rezistorlar zanjiridan foydalaniladi.
+Sensor 5°C dan 90°C gacha bo'lgan harorat oralig'ida ishlashga mo'ljallangan. Analog signal ESP32 tomonidan raqamli qiymatga aylantiriladi va dasturiy qayta ishlash orqali suv loyqaliligining o'zgarishi aniqlanadi. Loyqalilik NTU (Nephelometric Turbidity Units) birligida ifodalanishi mumkin. Sensor kuchlanishi va NTU qiymati o'rtasidagi aniq bog'liqlikni aniqlash uchun kalibrlash talab etiladi.
