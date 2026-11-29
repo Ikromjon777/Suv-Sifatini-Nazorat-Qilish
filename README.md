@@ -29,6 +29,7 @@ Suvning elektr o'tkazuvchanligi (EC — Electrical Conductivity) — suvning ele
 
 TDS (Total Dissolved Solids) suvda erigan umumiy moddalar miqdorini bildiradi. TDS va EC o'zaro bog'liq ko'rsatkichlar bo'lib, TDS qiymatidan foydalanib EC ni taxminiy hisoblash mumkin.
 ![Suv tarkibidagi ionlar va elektr o'tkazuvchanlik](images/photo2.jpg)
+<img src="images/photo2" width="400">
 ## Analog TDS sensori
 
 Analog TDS sensori suv tarkibidagi umumiy erigan moddalar miqdorini (TDS) o'lchash uchun mo'ljallangan. Ushbu sensor ichimlik suvi, gidroponika va boshqa suv sifatini tekshirish sohalarida qo'llanilishi mumkin. Sensor 3.3 ~ 5.5V kuchlanish kirishini qo'llab-quvvatlaydi va 0 ~ 2.3V analog chiqish kuchlanishiga ega bo'lib, uni 5V yoki 3.3V boshqaruv tizimlari va mikrokontrollerlar bilan ishlatish imkonini beradi.
