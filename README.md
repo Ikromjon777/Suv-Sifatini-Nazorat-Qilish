@@ -1,5 +1,7 @@
 # IoT asosida ESP32 yordamida ichimlik suvi sifatini monitoring qilish tizimi
-
+<p align="center">
+  <img src="images/q1.jpg" width="600">
+</p>
 ## Loyiha haqida umumiy ma'lumot
 
   Ushbu loyihada ESP32 Wi-Fi mikrokontrolleri, TDS sensori, DS18B20 harorat sensori va Turbidity (loyqalik) sensori yordamida suv sifatini monitoring qilish tizimi ishlab chiqiladi. Mazkur tizim suv sifatini baholashda muhim bo'lgan fizik-kimyoviy ko'rsatkichlarni kuzatish, o'lchash va tahlil qilish uchun mo'ljallangan.
