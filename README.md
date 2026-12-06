@@ -105,18 +105,25 @@ DS18B20 harorat sensorining DATA chiqishi ESP32 ning GPIO4 piniga ulanadi. Senso
 | Sensor GND | GND |
 
 Mening qurilmamda harorat sensori xona haroratini ko‘rsatadi. TDS sensori suvga tushirilmaganda EC qiymati 0 bo‘ladi. Bundan tashqari, Turbidity (loyqalik) sensori ham mavjud bo‘lib, u havoda turganida RAW qiymatini ko‘rsatadi. Ushbu ma’lumotlarni OLED displeyda ko‘rish mumkin.
+
 <p align="center">
   <img src="images/q2.jpg" width="600">
 </p>
+
 Suvga botirilganda: Qurilmadagi 4 ta sensor — harorat, TDS, EC va Turbidity — suv haqidagi ma’lumotlarni ko‘rsatadi. Harorat sensori suv haroratini, TDS sensori suvdagi erigan moddalar miqdorini, EC suvning elektr o‘tkazuvchanligini, Turbidity sensori esa suvning loyqalik darajasini aniqlashga yordam beradi. Barcha o‘lchov natijalari ESP32 orqali qayta ishlanib, OLED displeyda aks ettiriladi.
+
 <p align="center">
   <img src="images/q4.jpg" width="600">
 </p>
+
 Suvga tuz qo‘shilganda TDS va EC qiymatlarining o‘zgarishi: Suvga tuz qo‘shilishi natijasida undagi erigan ionlar miqdori ortadi. Shu sababli TDS sensori ko‘rsatkichi oshadi. EC (elektr o‘tkazuvchanlik) qiymati ham ortadi, chunki suv tarkibidagi ionlar elektr tokini yaxshiroq o‘tkazadi.
+
 <p align="center">
   <img src="images/q5.jpg" width="600">
 </p>
+
 Loyqa suvga botirilganda: Turbidity sensori suvning loyqalik darajasiga qarab RAW qiymatini o‘zgartiradi. Tajriba davomida loyqa suvga botirilganda RAW qiymati kamaydi. Suv qanchalik loyqa bo‘lsa, sensor ko‘rsatkichi shunchalik past bo‘lishi kuzatildi. Olingan natijalar ESP32 orqali qayta ishlanib, OLED displeyda namoyish etildi.
+
 <p align="center">
   <img src="images/q3.jpg" width="600">
 </p>
